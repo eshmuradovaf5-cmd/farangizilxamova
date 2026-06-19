@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farangiz - Portfolio"🎀"</title>
+    <style>
+        body {
+            background-color: #fdf6f7;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .profile-card {
+            background-color: #ffffff;
+            width: 330px;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 8px 24px rgba(255, 141, 161, 0.15);
+            text-align: center;
+            border: 1px solid #ffe4e1;
+        }
+
+        /* Portfolio sarlavhasi */
+        .title {
+            font-size: 22px;
+            color: #ff8da1;
+            margin-top: 0;
+            margin-bottom: 25px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* Rasm joylashadigan to'rtburchak (tortmish) */
+        .photo-box {
+            width: 170px;
+            height: 170px;
+            margin: 0 auto 30px auto;
+            border: 3px dashed #ffb6c1;
+            border-radius: 15px;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #fff5f7;
+            box-shadow: inset 0 0 10px rgba(0,0,0,0.02);
+        }
+
+        .photo-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* 5 ta ma'lumotlar chiziqlari */
+        .info-lines {
+            display: flex;
+            flex-direction: column;
+            gap: 22px;
+            padding: 0 10px;
+        }
+
+        .line-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 2px dashed #ffb6c1;
+            padding-bottom: 6px;
+            font-size: 15px;
+            position: relative;
+        }
+
+        /* Chiziqlarning chetidagi bantiklar */
+        .line-item::before, .line-item::after {
+            content: "🎀";
+            font-size: 12px;
+            position: absolute;
+            bottom: -3px;
+        }
+
+        .line-item::before {
+            left: -22px;
+        }
+
+        .line-item::after {
+            right: -22px;
+        }
+
+        .label {
+            font-weight: bold;
+            color: #ff8da1;
+        }
+
+        .value {
+            font-weight: bold;
+            color: #4a4a4a;
+            background-color: #fff5f7;
+            padding: 2px 8px;
+            border-radius: 8px;
+            border: 1px solid #ffe4e1;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <h2 class="title">🎀 Portfolio 🎀</h2>
+
+        <div class="photo-box">
+            <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAoHCBYVFRgVFRYYGRgZGhkaHBwYGBkZGhwaGhkaGRgcGBkcIS4lHB4rIRgaJjgmKy8xNTU1GiQ7QDs0Py40NTEBDAwMEA8QHhISHzQrISs0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NP/AABEIAOEA4QMBIgACEQEDEQH/xAAbAAABBQEBAAAAAAAAAAAAAAAEAAIDBQYBB//EADwQAAIBAwIEAwYGAQMDBAMAAAECEQADIRIxBCJBUWETcYEFMpGhscFCUmJy0fDhgpKiU7LCI3Oz8ST/xAAaAQADAQEBAQAAAAAAAAAAAAAAAQMCBAUG/8QAIhEAAgICAgIDAQEAAAAAAAAAAAECEQMhEjEiQWETUXEE/9oADAMBAAIRAxEAPwD1AnNInpSO9InemB0GlNNDf3UfUAnrSGf09/rS08vr2+tAHZpA0gM/vSjv9aBnZpE0p8/X60p8/WiwEppA0vP5/WmO4AJJgDqTHzoAdp8qUUOOKXv86InpTA7FIUuIcoBqIE6VExGpjCj1NPDDrQByKa6CZIwIP0p/pTOfWkB010UvP1pTQAtO9vxp00h5eVKZ+f7UAIUqU+fzpZ3pAIiuRXfWlk0wEU7fKuxXDTvIedIAXjDCH0pUX9KVDGefv8Axp7P5fCmhP009vIUkDAuL9orbaGImAYmMTGx8pq0D6gG6HPrXnvt+wzXWIUnYfAV6HwghEA/KPpSjK7NlFJIId8H9oqK5d0KzkCFljAkkAdutTPvS4m0XtMoEkg7b+lLNKUYNoMEVKSTAn9p6U1XbS2gCDBBggwR2gAnOat+Iv6BJO4XEn3m0gCPWvOfatgpcUMpU6Zg56eVehe1v/jB6gKR6gSPhUv5skptNl/5scYxaX7DfaHEm2pYBSwBwWhZAnJiR7vSuXmYidOkidp0npBOIqv8Aa66wF/8AtvPlvP7VbshZSMkgSfiY+H7V0ZJNInCKbAsXCp93U6pBMwZ8wP7pPZunCgMwn3pgbAbkdq7dtlbtoEQWupHkHUkA+oq2XhH0vqmSzbZMMYn7VH
